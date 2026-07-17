@@ -1,3 +1,22 @@
-h1{
-    color:brown;
+body{
+    margin: 0px;
 }
+
+h1 {
+    color: rgb(127, 139, 247);
+}
+
+.navbar{
+    border-style:double;
+    border-width: 3px;
+    border-color: rgb(29, 28, 28);
+    padding: 25px;
+    text-align: center;
+}
+
+.navbar a{
+    padding: 20px;
+    text-decoration: none;
+    color: rgb(15, 14, 14);
+    font-size: 20px;
+}```
